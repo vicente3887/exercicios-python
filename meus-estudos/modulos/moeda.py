@@ -11,4 +11,4 @@ def diminuir(n):
     return n - (n*0.05)
 
 def moeda(n):
-    return "R$",n
+    return f"R${n}"
